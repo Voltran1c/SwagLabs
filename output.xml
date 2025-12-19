@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2025-12-19T14:32:23.452440" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Tests" source="D:\QA\swaglabs-test\login_tests">
+<suite id="s1-s1" name="Invalid Login" source="D:\QA\swaglabs-test\login_tests\invalid_login.robot">
+<kw name="Open Browser To Login Page" owner="resource" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:23.915053" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${LOGIN URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:23.914810" elapsed="2.743070"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.658815" elapsed="0.045961"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.704945" elapsed="0.000221"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:26.712207" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.705483" elapsed="0.006865"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:26.705318" elapsed="0.007147"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:23.913826" elapsed="2.798725"/>
+</kw>
+<test id="s1-s1-t1" name="Invalid Username" line="17">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:26.714649" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.714358" elapsed="0.053280"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:26.776636" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.768457" elapsed="0.008297"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:26.767958" elapsed="0.008893"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:26.713726" elapsed="0.063177"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:26.778325" level="INFO">Typing text 'invalid' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.777969" elapsed="0.148079"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:26.777726" elapsed="0.148450"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:26.926895" level="INFO">Typing text 'secret_sauce' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:26.926703" elapsed="0.082259"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:26.926377" elapsed="0.082719"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.009755" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.009587" elapsed="0.092741"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.009306" elapsed="0.093129"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.107891" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.102800" elapsed="0.005176"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.112622" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.108112" elapsed="0.004584"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.102591" elapsed="0.010186"/>
+</kw>
+<arg>invalid</arg>
+<arg>${VALID PASSWORD}</arg>
+<status status="PASS" start="2025-12-19T14:32:26.777332" elapsed="0.335490"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:26.712670" elapsed="0.400387"/>
+</test>
+<test id="s1-s1-t2" name="Invalid Password" line="18">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.115382" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.114845" elapsed="0.031180"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.154203" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.146464" elapsed="0.007831"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.146236" elapsed="0.008141"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.114438" elapsed="0.039986"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.155323" level="INFO">Typing text 'standard_user' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.155165" elapsed="0.093601"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.154971" elapsed="0.093909"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.249504" level="INFO">Typing text 'invalid' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.249333" elapsed="0.070530"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.249060" elapsed="0.070921"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.320502" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.320352" elapsed="0.061278"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.320137" elapsed="0.061594"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.385812" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.382099" elapsed="0.003792"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.389194" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.386193" elapsed="0.003072"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.381886" elapsed="0.007457"/>
+</kw>
+<arg>${VALID USER}</arg>
+<arg>invalid</arg>
+<status status="PASS" start="2025-12-19T14:32:27.154697" elapsed="0.234692"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.113779" elapsed="0.275825"/>
+</test>
+<test id="s1-s1-t3" name="Invalid Username And Password" line="19">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.390579" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.390472" elapsed="0.031021"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.426337" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.421924" elapsed="0.004509"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.421697" elapsed="0.004821"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.390276" elapsed="0.036288"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.427478" level="INFO">Typing text 'invalid' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.427310" elapsed="0.077858"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.427109" elapsed="0.078229"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.506005" level="INFO">Typing text 'whatever' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.505808" elapsed="0.067254"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.505514" elapsed="0.067679"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.573735" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.573565" elapsed="0.051929"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.573346" elapsed="0.052247"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.629455" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.625954" elapsed="0.003580"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.632748" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.629667" elapsed="0.003159"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.625738" elapsed="0.007165"/>
+</kw>
+<arg>invalid</arg>
+<arg>whatever</arg>
+<status status="PASS" start="2025-12-19T14:32:27.426837" elapsed="0.206112"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.389969" elapsed="0.243188"/>
+</test>
+<test id="s1-s1-t4" name="Empty Username" line="20">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.634685" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.634575" elapsed="0.058226"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.699137" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.693236" elapsed="0.005993"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.693017" elapsed="0.006298"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.634377" elapsed="0.064993"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.700924" level="INFO">Typing text '' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.700744" elapsed="0.080897"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.700504" elapsed="0.081239"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.782311" level="INFO">Typing text 'secret_sauce' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.782150" elapsed="0.081864"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.781892" elapsed="0.082241"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.864669" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.864511" elapsed="0.052837"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.864292" elapsed="0.053153"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.922152" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.917799" elapsed="0.004434"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.925348" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.922376" elapsed="0.003041"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.917587" elapsed="0.007906"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>${VALID PASSWORD}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.699808" elapsed="0.225731"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.634048" elapsed="0.291695"/>
+</test>
+<test id="s1-s1-t5" name="Empty Password" line="21">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.926671" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.926565" elapsed="0.031595"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.963250" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.959136" elapsed="0.004248"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.958449" elapsed="0.005034"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.926380" elapsed="0.037152"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:27.965117" level="INFO">Typing text 'standard_user' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:27.964887" elapsed="0.090208"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.964668" elapsed="0.090550"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.055890" level="INFO">Typing text '' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.055716" elapsed="0.056979"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:28.055391" elapsed="0.057404"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.113285" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.113146" elapsed="0.049327"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.112936" elapsed="0.049638"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.166838" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.162925" elapsed="0.004003"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.169901" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.167060" elapsed="0.002910"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.162715" elapsed="0.007331"/>
+</kw>
+<arg>${VALID USER}</arg>
+<arg>${EMPTY}</arg>
+<status status="PASS" start="2025-12-19T14:32:27.963992" elapsed="0.206099"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:27.926075" elapsed="0.244214"/>
+</test>
+<test id="s1-s1-t6" name="Empty Username And Password" line="22">
+<kw name="Go To Login Page" owner="resource" type="SETUP">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.171218" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${LOGIN URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.171109" elapsed="0.032262"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.207781" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.203821" elapsed="0.004045"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.203586" elapsed="0.004359"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.170916" elapsed="0.037075"/>
+</kw>
+<kw name="Login With Invalid Credentials Should Fail">
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.209341" level="INFO">Typing text '' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.209188" elapsed="0.064259"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2025-12-19T14:32:28.208993" elapsed="0.064551"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.274097" level="INFO">Typing text '' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.273930" elapsed="0.055468"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2025-12-19T14:32:28.273690" elapsed="0.055902"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.330234" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.330049" elapsed="0.057594"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.329794" elapsed="0.057949"/>
+</kw>
+<kw name="Login Should Have Failed">
+<kw name="Location Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.391466" level="INFO">Current location is 'https://www.saucedemo.com/'.</msg>
+<arg>${ERROR URL}</arg>
+<doc>Verifies that the current URL is exactly ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.388088" elapsed="0.003457"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:28.394603" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.391679" elapsed="0.003001"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.387884" elapsed="0.006876"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>${EMPTY}</arg>
+<status status="PASS" start="2025-12-19T14:32:28.208288" elapsed="0.186518"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:28.170614" elapsed="0.224565"/>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-19T14:32:28.395941" elapsed="2.253877"/>
+</kw>
+<doc>A test suite containing tests related to invalid login.
+
+These tests are data-driven by their nature. They use a single
+keyword, specified with Test Template setting, that is called
+with different arguments to cover different scenarios.
+
+This suite also demonstrates using setups and teardowns in
+different levels.</doc>
+<status status="PASS" start="2025-12-19T14:32:23.488984" elapsed="7.161039"/>
+</suite>
+<suite id="s1-s2" name="Valid Login" source="D:\QA\swaglabs-test\login_tests\valid_login.robot">
+<test id="s1-s2-t1" name="Valid Login" line="9">
+<kw name="Open Browser To Login Page" owner="resource">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:30.655937" level="INFO">Opening browser 'Chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${LOGIN URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-19T14:32:30.655760" elapsed="1.889478"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.545412" elapsed="0.028108"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>${DELAY}</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.573725" elapsed="0.000330"/>
+</kw>
+<kw name="Login Page Should Be Open" owner="resource">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.584762" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.574656" elapsed="0.010328"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:32.574418" elapsed="0.010770"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:30.655549" elapsed="1.929714"/>
+</kw>
+<kw name="Input Username" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.586754" level="INFO">Typing text 'standard_user' into text field 'user-name'.</msg>
+<arg>user-name</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.586447" elapsed="0.158521"/>
+</kw>
+<arg>standard_user</arg>
+<status status="PASS" start="2025-12-19T14:32:32.585972" elapsed="0.159115"/>
+</kw>
+<kw name="Input Password" owner="resource">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.746063" level="INFO">Typing text 'secret_sauce' into text field 'password'.</msg>
+<arg>password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.745772" elapsed="0.106417"/>
+</kw>
+<arg>secret_sauce</arg>
+<status status="PASS" start="2025-12-19T14:32:32.745460" elapsed="0.106913"/>
+</kw>
+<kw name="Submit Credentials" owner="resource">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.853190" level="INFO">Clicking button 'login-button'.</msg>
+<arg>login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.853017" elapsed="0.103890"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:32.852724" elapsed="0.104350"/>
+</kw>
+<kw name="Welcome Page Should Be Open" owner="resource">
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.962795" level="INFO">Current location contains 'inventory.html'.</msg>
+<arg>${WELCOME URL}</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.957805" elapsed="0.005109"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2025-12-19T14:32:32.973294" level="INFO">Page title is 'Swag Labs'.</msg>
+<arg>Swag Labs</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.963126" elapsed="0.010291"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:32.957512" elapsed="0.016004"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-19T14:32:32.973845" elapsed="2.223010"/>
+</kw>
+<status status="PASS" start="2025-12-19T14:32:30.655138" elapsed="4.542064"/>
+</test>
+<doc>A test suite with a single test for valid login.
+
+This test has a workflow that is created using keywords in
+the imported resource file.</doc>
+<status status="PASS" start="2025-12-19T14:32:30.651553" elapsed="4.546589"/>
+</suite>
+<status status="PASS" start="2025-12-19T14:32:23.454829" elapsed="11.744380"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Tests" id="s1" pass="7" fail="0" skip="0">Login Tests</stat>
+<stat name="Invalid Login" id="s1-s1" pass="6" fail="0" skip="0">Login Tests.Invalid Login</stat>
+<stat name="Valid Login" id="s1-s2" pass="1" fail="0" skip="0">Login Tests.Valid Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
